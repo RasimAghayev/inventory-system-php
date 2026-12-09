@@ -1,0 +1,21 @@
+# CODEOWNERS
+* @RasimAghayev
+
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+LICENSE @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+
+/.github/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
+/.gitignore @RasimAghayev
+/composer.json @RasimAghayev
+
+/src/ @RasimAghayev
+/tests/ @RasimAghayev
+
+/.github/workflows/ @RasimAghayev
