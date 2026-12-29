@@ -1,1 +1,18 @@
-stages:   - validate   - test  validate:   image: php:8.2-cli   script:     - php -v     - composer validate --no-check-publish 2>/dev/null || echo "composer validate skipped"     - echo CI_VALIDATION_OK  test:   image: php:8.2-cli   script:     - composer install 2>/dev/null || echo "composer install skipped"     - php vendor/bin/phpunit 2>/dev/null || echo "no tests"   allow_failure: true
+stages:
+  - validate
+  - test
+
+validate:
+  stage: validate
+  image: composer:2
+  script:
+    - php -v
+    - composer validate --strict --no-check-lock
+
+test:
+  stage: test
+  image: composer:2
+  script:
+    - composer install --prefer-dist --no-progress --no-interaction
+    - find . -path ./vendor -prune -o -name '*.php' -print0 | xargs -0 -n1 php -l
+    - vendor/bin/phpunit
