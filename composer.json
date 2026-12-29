@@ -1,2 +1,18 @@
-{"name": "rasimaghayev/inventory-system-php", "require": {"php": ">=8.1"}}
-
+{
+    "name": "rasimaghayev/inventory-system-php",
+    "description": "A PHP inventory management system with REST API",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.5"
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
